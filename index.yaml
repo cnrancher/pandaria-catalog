@@ -625,6 +625,36 @@ entries:
       catalog.cattle.io/auto-install: rancher-f5-cis-crd=match
       catalog.cattle.io/certified: rancher
       catalog.cattle.io/display-name: Rancher F5 CIS
+      catalog.cattle.io/kube-version: '>= 1.35.0-0'
+      catalog.cattle.io/namespace: kube-system
+      catalog.cattle.io/os: linux
+      catalog.cattle.io/permits-os: linux
+      catalog.cattle.io/rancher-version: '>= 2.16.0-0 < 2.17.0-0'
+      catalog.cattle.io/release-name: rancher-f5-cis
+    apiVersion: v2
+    appVersion: 2.16.1
+    created: "2026-12-21T15:59:15.276812+08:00"
+    description: Deploy the F5 Networks BIG-IP Controller for Kubernetes and OpenShift
+      (k8s-bigip-ctlr).
+    digest: 319a4eaad20b87f284894448c79fe9da928abc679687dca0defec889b601595d
+    home: https://github.com/F5Networks/k8s-bigip-ctlr
+    icon: https://cdn.f5.com/websites/support/assets/images/logo.svg
+    keywords:
+    - f5
+    - bigip
+    maintainers:
+    - email: hang.jiang@suse.com
+      name: jianghang8421
+    name: rancher-f5-cis
+    sources:
+    - https://github.com/F5Networks/k8s-bigip-ctlr
+    urls:
+    - assets/rancher-f5-cis/rancher-f5-cis-111.0.0+up0.0.29.tgz
+    version: 111.0.0+up0.0.29
+  - annotations:
+      catalog.cattle.io/auto-install: rancher-f5-cis-crd=match
+      catalog.cattle.io/certified: rancher
+      catalog.cattle.io/display-name: Rancher F5 CIS
       catalog.cattle.io/kube-version: '>= 1.34.0-0'
       catalog.cattle.io/namespace: kube-system
       catalog.cattle.io/os: linux
@@ -682,6 +712,34 @@ entries:
     - assets/rancher-f5-cis/rancher-f5-cis-109.0.0+up0.0.29.tgz
     version: 109.0.0+up0.0.29
   rancher-f5-cis-crd:
+  - annotations:
+      catalog.cattle.io/certified: rancher
+      catalog.cattle.io/display-name: Rancher F5 CIS CRD
+      catalog.cattle.io/hidden: "true"
+      catalog.cattle.io/kube-version: '>= 1.35.0-0'
+      catalog.cattle.io/os: linux
+      catalog.cattle.io/permits-os: linux
+      catalog.cattle.io/rancher-version: '>= 2.16.0-0 < 2.17.0-0'
+      catalog.cattle.io/release-name: rancher-f5-cis-crd
+    apiVersion: v2
+    appVersion: 2.16.1
+    created: "2026-12-21T15:59:14.480828+08:00"
+    description: Deploy the F5 Networks BIG-IP Controller CRD for Kubernetes (k8s-bigip-ctlr).
+    digest: 6843c6a84523cabd9cd88a7bf1916c5d1750751eddb8de9711329dab88de06c2
+    home: https://github.com/F5Networks/k8s-bigip-ctlr
+    icon: https://cdn.f5.com/websites/support/assets/images/logo.svg
+    keywords:
+    - f5
+    - bigip
+    maintainers:
+    - email: hang.jiang@suse.com
+      name: jianghang8421
+    name: rancher-f5-cis-crd
+    sources:
+    - https://github.com/F5Networks/k8s-bigip-ctlr
+    urls:
+    - assets/rancher-f5-cis-crd/rancher-f5-cis-crd-111.0.0+up0.0.29.tgz
+    version: 111.0.0+up0.0.29
   - annotations:
       catalog.cattle.io/certified: rancher
       catalog.cattle.io/display-name: Rancher F5 CIS CRD
@@ -948,6 +1006,39 @@ entries:
       catalog.cattle.io/namespace: hami
       catalog.cattle.io/os: linux
       catalog.cattle.io/permits-os: linux
+      catalog.cattle.io/rancher-version: '>= 2.16.0-0 < 2.17.0-0'
+      catalog.cattle.io/release-name: rancher-hami
+    apiVersion: v2
+    appVersion: 2.9.0
+    created: "2026-12-21T15:59:18.915533+08:00"
+    dependencies:
+    - condition: hami-webui.enabled
+      name: hami-webui
+      repository: file://./charts/hami-webui
+      version: 1.2.0
+    description: Heterogeneous AI Computing Virtualization Middleware
+    digest: 76707ae58267aeb31936e0e9520d1395df3475822587906a5ca55f3a76e18935
+    keywords:
+    - vgpu
+    - gpu
+    kubeVersion: '>= 1.28.0-0'
+    maintainers:
+    - email: hang.jiang@suse.com
+      name: jianghang8421
+    name: rancher-hami
+    sources:
+    - https://github.com/Project-HAMi/HAMi
+    type: application
+    urls:
+    - assets/rancher-hami/rancher-hami-111.0.0+up2.9.0.tgz
+    version: 111.0.0+up2.9.0
+  - annotations:
+      catalog.cattle.io/certified: rancher
+      catalog.cattle.io/display-name: Rancher HAMi
+      catalog.cattle.io/kube-version: '>= 1.28.0-0'
+      catalog.cattle.io/namespace: hami
+      catalog.cattle.io/os: linux
+      catalog.cattle.io/permits-os: linux
       catalog.cattle.io/rancher-version: '>= 2.15.0-0 < 2.16.0-0'
       catalog.cattle.io/release-name: rancher-hami
     apiVersion: v2
@@ -1039,6 +1130,21 @@ entries:
     - assets/rancher-hami/rancher-hami-109.0.0+up2.6.1.tgz
     version: 109.0.0+up2.6.1
   rancher-k8s-auditlog-collector:
+  - annotations:
+      catalog.cattle.io/kube-version: '>= 1.33.0-0'
+      catalog.cattle.io/rancher-version: '>= 2.16.0-0 < 2.17.0-0'
+    apiVersion: v2
+    appVersion: 2.2.3
+    created: "2026-12-21T15:59:13.556619+08:00"
+    description: collect k8s auditlog for rancher auditlog server
+    digest: 0f7819911fc0a33a9242f1209d0f2a266d2fafd5e53cfa4687618c1f3db125d9
+    icon: https://raw.githubusercontent.com/fluent/fluentd-docs/master/public/logo/Fluentd_square.png
+    kubeVersion: '>= 1.33.0-0'
+    name: rancher-k8s-auditlog-collector
+    type: application
+    urls:
+    - assets/rancher-k8s-auditlog-collector/rancher-k8s-auditlog-collector-0.9.0.tgz
+    version: 0.9.0
   - annotations:
       catalog.cattle.io/kube-version: '>= 1.33.0-0'
       catalog.cattle.io/rancher-version: '>= 2.15.0-0 < 2.16.0-0'
