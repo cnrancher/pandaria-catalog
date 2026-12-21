@@ -111,6 +111,34 @@ entries:
       catalog.cattle.io/namespace: mcs-addon-system
       catalog.cattle.io/os: linux
       catalog.cattle.io/permits-os: linux
+      catalog.cattle.io/rancher-version: '>= 2.16.0-0 < 2.17.0-0'
+      catalog.cattle.io/ui-component: mcs-ext-chart
+    apiVersion: v2
+    appVersion: 0.0.4
+    created: "2026-12-21T16:08:04.831811+08:00"
+    dependencies:
+    - name: mcs-addon
+      repository: file://./charts/mcs-addon
+      version: 0.0.1
+    - name: mcs-addon-crd
+      repository: file://./charts/mcs-addon-crd
+      version: 0.0.1
+    - name: submariner-operator
+      repository: file://./charts/submariner-operator
+      version: 0.0.1
+    description: Multi-cluster Service Extension Chart
+    digest: cf74d05bcc21618547558f43af5e2c2734d223c9f146d857dfec17590f5c5ec4
+    icon: https://pub-68160d88f4744423960a290fc7a5031d.r2.dev/mcs-icon.png
+    name: mcs-ext-chart
+    urls:
+    - assets/mcs-ext-chart/mcs-ext-chart-0.0.4.tgz
+    version: 0.0.4
+  - annotations:
+      catalog.cattle.io/display-name: Multi-cluster Service Addon
+      catalog.cattle.io/kube-version: '>= 1.23.0-0'
+      catalog.cattle.io/namespace: mcs-addon-system
+      catalog.cattle.io/os: linux
+      catalog.cattle.io/permits-os: linux
       catalog.cattle.io/rancher-version: '>= 2.15.0-0 < 2.16.0-0'
       catalog.cattle.io/ui-component: mcs-ext-chart
     apiVersion: v2
