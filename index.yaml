@@ -5,6 +5,41 @@ entries:
       catalog.cattle.io/auto-install: kopilot-crd=match
       catalog.cattle.io/certified: rancher
       catalog.cattle.io/display-name: Liz GC
+      catalog.cattle.io/kube-version: '>= 1.35.0-0 < 1.38.0-0'
+      catalog.cattle.io/namespace: kopilot-system
+      catalog.cattle.io/os: linux
+      catalog.cattle.io/permits-os: linux
+      catalog.cattle.io/rancher-version: '>= 2.16.0-0 < 2.17.0-0'
+      catalog.cattle.io/release-name: kopilot
+      catalog.cattle.io/type: cluster-tool
+    apiVersion: v2
+    appVersion: 0.7.2
+    created: "2026-12-21T17:51:44.704442+08:00"
+    dependencies:
+    - condition: langfuse.deploy
+      name: langfuse
+      repository: file://./charts/langfuse
+      version: 2.4.1
+    - condition: rustfs.deploy
+      name: rustfs
+      repository: file://./charts/rustfs
+      version: 1.0.5
+    description: Helm chart for managing Liz GC resources
+    digest: 28cd59caa6d00fb5488a79ff39ea51108ace80acd82dc050357f2e675b0e3f51
+    home: https://github.com/cnrancher/kopilot
+    maintainers:
+    - email: Zhenyang.Zhao@suse.com
+      name: ZhenyangZhao
+    name: kopilot
+    sources:
+    - https://github.com/cnrancher/kopilot
+    urls:
+    - assets/kopilot/kopilot-111.0.0+up0.7.2.tgz
+    version: 111.0.0+up0.7.2
+  - annotations:
+      catalog.cattle.io/auto-install: kopilot-crd=match
+      catalog.cattle.io/certified: rancher
+      catalog.cattle.io/display-name: Liz GC
       catalog.cattle.io/kube-version: '>= 1.34.0-0 < 1.37.0-0'
       catalog.cattle.io/namespace: kopilot-system
       catalog.cattle.io/os: linux
@@ -54,6 +89,31 @@ entries:
     - assets/kopilot/kopilot-110.0.0+up0.6.0.tgz
     version: 110.0.0+up0.6.0
   kopilot-crd:
+  - annotations:
+      catalog.cattle.io/certified: rancher
+      catalog.cattle.io/hidden: "true"
+      catalog.cattle.io/kube-version: '>= 1.35.0-0 < 1.38.0-0'
+      catalog.cattle.io/namespace: kopilot-system
+      catalog.cattle.io/os: linux
+      catalog.cattle.io/permits-os: linux
+      catalog.cattle.io/rancher-version: '>= 2.16.0-0 < 2.17.0-0'
+      catalog.cattle.io/release-name: kopilot-crd
+      catalog.cattle.io/type: cluster-tool
+    apiVersion: v2
+    appVersion: 0.7.2
+    created: "2026-12-21T17:21:35.439272+08:00"
+    description: Helm chart for Liz GC CRDs
+    digest: 2fa0fc6788d9be6b6442d61687df848dc88dac640abd8bda4c2ae42358fc6163
+    home: https://github.com/cnrancher/kopilot
+    maintainers:
+    - email: Zhenyang.Zhao@suse.com
+      name: ZhenyangZhao
+    name: kopilot-crd
+    sources:
+    - https://github.com/cnrancher/kopilot
+    urls:
+    - assets/kopilot-crd/kopilot-crd-111.0.0+up0.7.2.tgz
+    version: 111.0.0+up0.7.2
   - annotations:
       catalog.cattle.io/certified: rancher
       catalog.cattle.io/hidden: "true"

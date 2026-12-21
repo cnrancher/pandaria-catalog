@@ -1,0 +1,52 @@
+
+{{- if and .Values.rustfs.deploy .Values.rustfs.bucketInit.enabled }}
+apiVersion: batch/v1
+kind: Job
+metadata:
+  name: kopilot-rustfs-bucket-init
+  namespace: {{ .Release.Namespace }}
+  annotations:
+    "helm.sh/hook": post-install,post-upgrade
+    "helm.sh/hook-weight": "10"
+    "helm.sh/hook-delete-policy": before-hook-creation,hook-succeeded
+spec:
+  backoffLimit: 5
+  template:
+    spec:
+      restartPolicy: OnFailure
+      containers:
+        - name: bucket-init
+          image: {{ template "kopilot.mc.image" . }}
+          imagePullPolicy: IfNotPresent
+          env:
+            - name: S3_ENDPOINT
+              value: {{ include "kopilot.s3.endpoint" . | quote }}
+            - name: ACCESS_KEY
+              value: {{ .Values.langfuse.s3.accessKeyId.value }}
+            - name: SECRET_KEY
+              value: {{ .Values.langfuse.s3.secretAccessKey.value }}
+            - name: BUCKETS
+              value: {{ join " " .Values.rustfs.bucketInit.buckets | quote }}
+          command:
+            - /bin/sh
+            - -c
+            - |
+              set -eu
+
+              echo "Waiting for RustFS..."
+
+              until mc alias set rustfs "$S3_ENDPOINT" \
+                "$ACCESS_KEY" "$SECRET_KEY" \
+                && mc ls rustfs >/dev/null 2>&1; do
+                sleep 5
+              done
+
+              echo "RustFS is ready"
+
+              for bucket in $BUCKETS; do
+                echo "Initializing bucket: $bucket"
+                mc mb --ignore-existing "rustfs/$bucket"
+              done
+
+              echo "All buckets initialized"
+{{- end }}

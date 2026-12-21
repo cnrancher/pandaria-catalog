@@ -1,0 +1,31 @@
+annotations:
+  catalog.cattle.io/auto-install: kopilot-crd=match
+  catalog.cattle.io/certified: rancher
+  catalog.cattle.io/display-name: Liz GC
+  catalog.cattle.io/kube-version: '>= 1.35.0-0 < 1.38.0-0'
+  catalog.cattle.io/namespace: kopilot-system
+  catalog.cattle.io/os: linux
+  catalog.cattle.io/permits-os: linux
+  catalog.cattle.io/rancher-version: '>= 2.16.0-0 < 2.17.0-0'
+  catalog.cattle.io/release-name: kopilot
+  catalog.cattle.io/type: cluster-tool
+apiVersion: v2
+appVersion: 0.7.2
+dependencies:
+- condition: langfuse.deploy
+  name: langfuse
+  repository: file://./charts/langfuse
+  version: 2.4.1
+- condition: rustfs.deploy
+  name: rustfs
+  repository: file://./charts/rustfs
+  version: 1.0.5
+description: Helm chart for managing Liz GC resources
+home: https://github.com/cnrancher/kopilot
+maintainers:
+- email: Zhenyang.Zhao@suse.com
+  name: ZhenyangZhao
+name: kopilot
+sources:
+- https://github.com/cnrancher/kopilot
+version: 111.0.0+up0.7.2
