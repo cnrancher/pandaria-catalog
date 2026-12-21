@@ -8,6 +8,9 @@ RANCHER_VERSION="${RANCHER_VERSION:-}"
 BRANCH_NAME=${BRANCH_NAME:-$(git rev-parse --abbrev-ref HEAD)}
 if [[ -z "$RANCHER_VERSION" ]]; then
     case $BRANCH_NAME in
+        */v2.16)
+            RANCHER_VERSION="v2.16"
+            ;;
         */v2.15)
             RANCHER_VERSION="v2.15"
             ;;

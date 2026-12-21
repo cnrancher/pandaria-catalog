@@ -1,4 +1,4 @@
-rancher_min_version: 2.15.0
+rancher_min_version: 2.16.0
 questions:
 - variable: args.bigip_url
   default: ""
