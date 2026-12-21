@@ -743,6 +743,32 @@ entries:
       catalog.cattle.io/auto-install: rancher-flat-network-crd=match
       catalog.cattle.io/certified: rancher
       catalog.cattle.io/display-name: Rancher FlatNetwork V2
+      catalog.cattle.io/kube-version: '>= 1.35.0-0'
+      catalog.cattle.io/namespace: cattle-flat-network
+      catalog.cattle.io/os: linux
+      catalog.cattle.io/permits-os: linux
+      catalog.cattle.io/rancher-version: '>= 2.16.0-alpha'
+      catalog.cattle.io/release-name: rancher-flat-network
+      catalog.cattle.io/type: cluster-tool
+    apiVersion: v2
+    appVersion: 0.2.6
+    created: "2026-12-21T21:11:33.993132+08:00"
+    description: Helm chart for managing rancher flat-network pods
+    digest: 865433b514c977548aca6490604ee8cd91f195a909339d8426cfd2e988d960dc
+    home: https://github.com/cnrancher/rancher-flat-network
+    maintainers:
+    - email: xin.wang@suse.com
+      name: SinghWang
+    name: rancher-flat-network
+    sources:
+    - https://github.com/cnrancher/rancher-flat-network
+    urls:
+    - assets/rancher-flat-network/rancher-flat-network-111.0.0+up0.2.6.tgz
+    version: 111.0.0+up0.2.6
+  - annotations:
+      catalog.cattle.io/auto-install: rancher-flat-network-crd=match
+      catalog.cattle.io/certified: rancher
+      catalog.cattle.io/display-name: Rancher FlatNetwork V2
       catalog.cattle.io/kube-version: '>= 1.34.0-0'
       catalog.cattle.io/namespace: cattle-flat-network
       catalog.cattle.io/os: linux
@@ -844,6 +870,30 @@ entries:
     - assets/rancher-flat-network/rancher-flat-network-107.0.0+up0.2.2.tgz
     version: 107.0.0+up0.2.2
   rancher-flat-network-crd:
+  - annotations:
+      catalog.cattle.io/certified: rancher
+      catalog.cattle.io/hidden: "true"
+      catalog.cattle.io/kube-version: '>= 1.35.0-0'
+      catalog.cattle.io/namespace: cattle-flat-network
+      catalog.cattle.io/os: linux
+      catalog.cattle.io/permits-os: linux
+      catalog.cattle.io/rancher-version: '>= 2.16.0-alpha'
+      catalog.cattle.io/release-name: rancher-flat-network-crd
+    apiVersion: v2
+    appVersion: 0.2.6
+    created: "2026-12-21T21:11:03.441222+08:00"
+    description: Rancher FlatNetwork CustomResourceDefinitions
+    digest: 3030132756dd2f4f846c25daa06e4906dfb0600b4a382adcfb53c2660548e720
+    home: https://github.com/cnrancher/rancher-flat-network
+    maintainers:
+    - email: xin.wang@suse.com
+      name: SinghWang
+    name: rancher-flat-network-crd
+    sources:
+    - https://github.com/cnrancher/rancher-flat-network
+    urls:
+    - assets/rancher-flat-network-crd/rancher-flat-network-crd-111.0.0+up0.2.6.tgz
+    version: 111.0.0+up0.2.6
   - annotations:
       catalog.cattle.io/certified: rancher
       catalog.cattle.io/hidden: "true"
@@ -1070,6 +1120,34 @@ entries:
     - assets/rancher-k8s-auditlog-collector/rancher-k8s-auditlog-collector-0.7.0.tgz
     version: 0.7.0
   rancher-macvlan:
+  - annotations:
+      catalog.cattle.io/certified: rancher
+      catalog.cattle.io/display-name: Rancher Macvlan
+      catalog.cattle.io/kube-version: '>=1.35.0-0'
+      catalog.cattle.io/namespace: kube-system
+      catalog.cattle.io/os: linux
+      catalog.cattle.io/permits-os: linux
+      catalog.cattle.io/rancher-version: '>= 2.16.0-0 < 2.17.0-0'
+      catalog.cattle.io/release-name: rancher-macvlan
+      catalog.cattle.io/type: cluster-tool
+    apiVersion: v2
+    appVersion: 1.0.6
+    created: "2026-12-21T20:57:32.122045+08:00"
+    description: The Macvlan Networking For Rancher2.x
+    digest: 189142376fb57a18d308f1c43b369985c661189bff8dfe30f07154e23a66c78a
+    home: https://github.com/cnrancher
+    keywords:
+    - networking
+    kubeVersion: '>=1.35.0-0'
+    maintainers:
+    - email: xin.wang@suse.com
+      name: XinWang
+    name: rancher-macvlan
+    sources:
+    - https://github.com/cnrancher
+    urls:
+    - assets/rancher-macvlan/rancher-macvlan-1.0.6.tgz
+    version: 1.0.6
   - annotations:
       catalog.cattle.io/certified: rancher
       catalog.cattle.io/display-name: Rancher Macvlan
