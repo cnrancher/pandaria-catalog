@@ -145,14 +145,14 @@ llm:
 # Used Kopilot Go binary image (operator, gateway, mcp-server)
 bundle:
   image:
-    repository: "prime/kopilot-bundle"
+    repository: "cnrancher/kopilot-bundle"
     tag: "v0.7.2"
     pullPolicy: IfNotPresent
 
 # Used Kopilot Python image (runtime)
 runtime:
   image:
-    repository: "prime/kopilot-runtime"
+    repository: "cnrancher/kopilot-runtime"
     tag: "v0.7.2"
     pullPolicy: IfNotPresent
 
@@ -252,7 +252,7 @@ redis:
     size: 10Gi
     subPath: ""
   image:
-    repository: "prime/kopilot-redis"
+    repository: "cnrancher/kopilot-redis"
     tag: "v0.7.2"
     pullPolicy: IfNotPresent
   securityContext:
