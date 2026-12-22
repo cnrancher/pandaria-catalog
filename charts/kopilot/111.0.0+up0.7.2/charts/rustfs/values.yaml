@@ -51,13 +51,13 @@ localEndpointHost:
 # This sets the container image more information can be found here: https://kubernetes.io/docs/concepts/containers/images/
 image:
   rustfs: # This sets the rustfs image repository and tag.
-    repository: rustfs/rustfs
+    repository: cnrancher/mirrored-rustfs-rustfs
     # This sets the pull policy for images.
     pullPolicy: IfNotPresent
     # Overrides the image tag whose default is the chart appVersion.
     tag: ""
   initImage: # This sets the init container image repository and tag.
-    repository: busybox
+    repository: cnrancher/mirrored-library-busybox
     pullPolicy: IfNotPresent
     tag: "stable"
 

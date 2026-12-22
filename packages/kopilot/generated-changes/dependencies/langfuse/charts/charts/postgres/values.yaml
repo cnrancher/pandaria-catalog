@@ -3,7 +3,7 @@
 ## PostgreSQL docker image
 image:
   registry: "docker.io"
-  repository: "postgres"
+  repository: "cnrancher/mirrored-suse-postgres"
   pullPolicy: IfNotPresent
   # Overrides the image tag whose default is the chart appVersion.
   tag: ""
