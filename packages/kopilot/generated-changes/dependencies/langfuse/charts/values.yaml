@@ -215,9 +215,9 @@ langfuse:
       # -- The image registry to use for the langfuse web pods. `global.imageRegistry` takes precedence when set.
       registry: docker.langfuse.com
       # -- The image repository to use for the langfuse web pods.
-      repository: langfuse/langfuse
+      repository: cnrancher/mirrored-langfuse-langfuse
       # -- The tag to use for the langfuse web pods. Using `langfuse.image.tag` if not set.
-      tag: Null
+      tag: ""
       # -- The pull policy to use for the langfuse web pods. Using `langfuse.image.pullPolicy` if not set.
       pullPolicy: Null
       # -- The pull secrets to use for the langfuse web pods. Using `langfuse.image.pullSecrets` if not set.
@@ -386,9 +386,9 @@ langfuse:
       # -- The image registry to use for the langfuse worker pods. `global.imageRegistry` takes precedence when set.
       registry: docker.langfuse.com
       # -- The image repository to use for the langfuse worker pods
-      repository: langfuse/langfuse-worker
+      repository: cnrancher/mirrored-langfuse-langfuse-worker
       # -- The tag to use for the langfuse worker pods. Using `langfuse.image.tag` if not set.
-      tag: Null
+      tag: ""
       # -- The pull policy to use for the langfuse worker pods. Using `langfuse.image.pullPolicy` if not set.
       pullPolicy: Null
       # -- The pull secrets to use for the langfuse worker pods. Using `langfuse.image.pullSecrets` if not set.
@@ -547,7 +547,7 @@ langfuse:
       # -- [Beta] The image repository to use for the AI gateway pods.
       repository: docker.langfuse.com/langfuse/ai-gateway
       # -- [Beta] The tag to use for the AI gateway pods. Using `langfuse.image.tag` if not set.
-      tag: Null
+      tag: ""
       # -- [Beta] The pull policy to use for the AI gateway pods. Using `langfuse.image.pullPolicy` if not set.
       pullPolicy: Null
       # -- [Beta] The pull secrets to use for the AI gateway pods. Using `langfuse.image.pullSecrets` if not set.
@@ -794,7 +794,7 @@ postgresql:
     # -- Postgres image registry. The Postgres sub-chart ignores `global.imageRegistry`, so set this too when using one.
     registry: docker.io
     # -- Postgres image. Defaults to the upstream Docker Hub image (Apache 2.0 / PostgreSQL license).
-    repository: postgres
+    repository: cnrancher/mirrored-suse-postgres
     tag: "18"
     pullPolicy: IfNotPresent
 
@@ -943,7 +943,7 @@ redis:
   image:
     registry: docker.io
     repository: valkey/valkey
-    tag: "8.0"
+    tag: ""
     pullPolicy: IfNotPresent
 
   service:
@@ -1052,9 +1052,9 @@ clickhouse:
       # -- ClickHouse server image registry. Empty pulls from Docker Hub. `global.imageRegistry` takes precedence when set.
       registry: ""
       # -- ClickHouse server image repository.
-      repository: clickhouse/clickhouse-server
+      repository: cnrancher/mirrored-clickhouse-clickhouse-server
       # -- ClickHouse server image tag. Keep aligned with the version recommended for Langfuse v4.
-      tag: "26.8.36.3"
+      tag: ""
       # -- Image pull secrets for ClickHouse pods (`spec.podTemplate.imagePullSecrets` on the ClickHouseCluster CR), e.g. `[{name: my-registry-secret}]`. Required when pulling from a private registry.
       pullSecrets: []
     storage:
@@ -1111,9 +1111,9 @@ clickhouse:
       # -- ClickHouse Keeper image registry. Empty pulls from Docker Hub. `global.imageRegistry` takes precedence when set.
       registry: ""
       # -- ClickHouse Keeper image repository.
-      repository: clickhouse/clickhouse-keeper
+      repository: cnrancher/mirrored-clickhouse-clickhouse-keeper
       # -- ClickHouse Keeper image tag. Keep aligned with the ClickHouse server tag.
-      tag: "26.8.36.3"
+      tag: ""
       # -- Image pull secrets for Keeper pods (`spec.podTemplate.imagePullSecrets` on the KeeperCluster CR), e.g. `[{name: my-registry-secret}]`. Required when pulling from a private registry.
       pullSecrets: []
     storage:
