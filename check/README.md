@@ -24,7 +24,7 @@ $ ./check --version=v2.7 ../
         repository: cnrancher/mirrored-image-name
         tag: v1.2.3
         ```
-    - 容器镜像的 Project 为 `cnrancher` 或 `rancher`。
+    - 容器镜像的 Project 为 `cnrancher`、`rancher` 或 `prime`。
 1. `systemDefaultRegistry` 检查：
     - 检测 Chart 的 `systemDefaultRegistry` 是否能生效。
     - `v2.7` 的 Charts 要求 `values.yaml` 中定义了:
