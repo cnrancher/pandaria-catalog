@@ -308,9 +308,9 @@ func (cc *Checker) imageCheck() error {
 		var imageValid bool = true
 		for image := range imageSet {
 			project := hangarUtils.GetProjectName(image)
-			if project != "rancher" && project != "cnrancher" {
+			if project != "rancher" && project != "cnrancher" && project != "prime" {
 				logrus.Errorf("The project of image %q in chart %q is neithor "+
-					"'rancher' nor 'cnrancher'", image, msg)
+					"'rancher' nor 'cnrancher' nor 'prime'", image, msg)
 				imageValid = false
 			}
 			foundImage = true
