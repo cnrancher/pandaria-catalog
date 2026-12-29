@@ -795,7 +795,7 @@ postgresql:
     registry: docker.io
     # -- Postgres image. Defaults to the upstream Docker Hub image (Apache 2.0 / PostgreSQL license).
     repository: cnrancher/mirrored-suse-postgres
-    tag: "18"
+    tag: "17"
     pullPolicy: IfNotPresent
 
   # -- Number of replicas for the Postgres StatefulSet. Single-instance only — set to 0 to suspend.
