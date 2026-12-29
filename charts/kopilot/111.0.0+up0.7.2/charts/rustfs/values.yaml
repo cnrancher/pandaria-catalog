@@ -59,7 +59,7 @@ image:
   initImage: # This sets the init container image repository and tag.
     repository: cnrancher/mirrored-library-busybox
     pullPolicy: IfNotPresent
-    tag: "stable"
+    tag: "1.38.0-glibc"
 
 # This is for the secrets for pulling an image from a private repository more information can be found here: https://kubernetes.io/docs/tasks/configure-pod-container/pull-image-private-registry/
 imagePullSecrets: []

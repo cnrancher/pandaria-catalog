@@ -14,7 +14,7 @@ entries:
       catalog.cattle.io/type: cluster-tool
     apiVersion: v2
     appVersion: 0.7.2
-    created: "2026-12-24T15:02:11.902959+08:00"
+    created: "2026-12-29T10:11:47.32441+08:00"
     dependencies:
     - condition: langfuse.deploy
       name: langfuse
@@ -25,7 +25,7 @@ entries:
       repository: file://./charts/rustfs
       version: 1.0.5
     description: Helm chart for managing Liz GC resources
-    digest: 75463609dce202f942acda32a3efbc9f1c8ea9b8cd642466faedda3a9486a68f
+    digest: b3db27e593cdfb4f204ee5e3358c9ba5962112db829be112c5f948b078b71e17
     home: https://github.com/cnrancher/kopilot
     maintainers:
     - email: Zhenyang.Zhao@suse.com
